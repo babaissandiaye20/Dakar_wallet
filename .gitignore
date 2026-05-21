@@ -1,0 +1,12 @@
+# Dossiers outils internes (ne pas versionner)
+.ralphy/
+.agent/
+.remember/
+
+# Bytecode Java
+*.class
+
+# Fichiers IDE
+.idea/
+*.iml
+.vscode/
